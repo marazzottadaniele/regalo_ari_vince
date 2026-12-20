@@ -22,5 +22,3 @@ python3 -m http.server 8000
 ```
 
 poi apri http://localhost:8000. Aprendo `index.html` come file il mosaico della rivelazione non funziona, perché il browser blocca la lettura dei pixel dell'immagine.
-
-Immagini e video del set: LEGO.com. LEGO® e Disney sono marchi dei rispettivi titolari.
