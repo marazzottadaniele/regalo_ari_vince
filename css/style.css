@@ -125,7 +125,7 @@ body[data-s=reveal] .sound,body[data-s=spin] .sound{color:rgba(42,29,23,.6)}
 .polaroid{width:272px;padding:14px 14px 0;background:#fbfaf6;border-radius:3px;transform:rotate(-4deg);box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 14px 28px rgba(0,0,0,.55)}
 .on .polaroid{animation:eject var(--d-focal) 1.4s var(--ease-drawer) both}
 .photo{position:relative;width:244px;height:244px;background:#1b1b1f;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.photo img{width:230px;height:244px;object-fit:contain;filter:blur(34px) brightness(.8);transform:scale(1.25)}
+.photo img{width:100%;height:100%;object-fit:cover;filter:blur(7px) brightness(.92) saturate(.9);transform:scale(1.1)}
 .develop{position:absolute;inset:0;background:#2e2c22;opacity:0}
 .on .develop{animation:develop 2.4s 1.75s cubic-bezier(.4,0,.6,1) both}
 .sheen{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.09) 50%,rgba(255,255,255,0) 60%);pointer-events:none}
